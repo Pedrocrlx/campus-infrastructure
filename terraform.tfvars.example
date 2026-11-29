@@ -1,0 +1,12 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "uksouth"
+name_prefix     = "campus-it-qa"
+
+# Add your frontend origins if browser access is needed.
+cors_allowed_origins = []
+
+# Use the resource ID of an existing Azure Container Apps environment.
+container_app_environment_id = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/<environment-resource-group>/providers/Microsoft.App/managedEnvironments/<environment-name>"
+
+# Use a published image that Azure can pull.
+frontend_image = "ghcr.io/pedrocrlx/campus-frontend@sha256:<digest>"
